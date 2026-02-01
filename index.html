@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MANOHAR — Portfolio</title>
+  <meta name="description" content="Personal portfolio of Your Name — web developer." />
+  <link rel="stylesheet" href="index.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">Jorige Manohar</a>
+
+      <button id="nav-toggle" aria-label="Open navigation" class="nav-toggle">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav">
+        <ul>
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Hi, I’m <span class="accent">MANOHAR</span></h1>
+          <p class="lead">Full-Stack Developer crafting efficient, scalable, and user-focused web solutions.</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn">See my work</a>
+            <a href="#contact" class="btn btn-outline">Contact me</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="mj.png" alt="Your Photo">
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="container">
+        <h2 class="section-title">About me</h2>
+        <div class="about-grid">
+          <div>
+            <p>I’m Jorige Manohar, a passionate Full-Stack Developer who loves transforming ideas into functional, beautiful digital experiences. I enjoy working at the intersection of creativity and logic — where code meets design, and imagination turns into something real.</p>
+
+            <p>>My journey into coding began with curiosity. I always wondered how websites and applications worked behind the scenes — how a few lines of code could make something interactive and intelligent. That curiosity turned into passion the moment I built my first simple program and watched it come to life. Since then, I’ve been hooked on learning, experimenting, and improving with every project I take on.</p>
+
+            <p>I’m skilled in a range of technologies including Java, Python, HTML, CSS, JavaScript, and React.js. These tools allow me to build full-stack applications — from designing responsive user interfaces to developing strong, efficient backends. I love exploring how each technology complements the other to create seamless, scalable, and engaging web solutions.</p>
+
+             <p>For me, coding isn’t just about solving problems — it’s about creating experiences. I’m driven by a desire to build software that not only works but also makes people’s lives easier and more enjoyable. I believe every project is a chance to learn something new, push boundaries, and grow as a developer and creator.</p>
+
+            <p>“I don’t just write code — I craft experiences that connect people and ideas.”</p><BR><BR><BR><BR>
+            <ul class="about-list">
+              <li><strong>Location:</strong> chennai, india</li>
+              <li><strong>Email:</strong> manoharjorige@gmail.com</li>
+              <li><strong>Availability:</strong> Open to work / freelancing</li>
+            </ul>
+          </div>
+          <div>
+            <h2>Experience</h2>
+            <p><h3>**Personal Portfolio Website** </h3>– <br>Designed and developed a responsive personal portfolio using HTML, CSS, and JavaScript.  <br>
+               <h3>**Second-Hand Car Buying and Selling E-Commerce Website**</h3>-<BR>I designed and developed a responsive e-commerce platform that allows users to buy and sell used cars with ease. The application features an intuitive user interface, smooth navigation, and dynamic data rendering powered by React.js.  </p>
+            <h3>Education</h3>
+            <p>**Bachelor of Technology (B.Tech) in Computer Science and Engineering** <br>
+               Jeppiaar University, Chennai  <br>
+               Expected Graduation: 2027 </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="project-filter">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="ui">UI</button>
+          <button class="filter-btn" data-filter="other">Other</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- project item -->
+          <article class="project-card" data-type="web">
+            <img src="car.png" alt="Project 1">
+            <div class="project-body">
+              <h3>MJ cars</h3>
+              <p>Second-Hand cars e-commerce website. Tech used: HTML, CSS, JS,ReactJS.</p>
+              <div class="project-links">
+                <a href="https://mjcarshop.netlify.app/" target="_blank">Live</a>
+                <a href="https://mjcarshop.netlify.app/" target="_blank">Repo</a>
+              </div>
+            </div>
+          </article>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill">
+            <h4>HTML</h4>
+            <div class="skill-bar"><div class="skill-fill" style="width:92%"></div></div>
+          </div>
+          <div class="skill">
+            <h4>CSS</h4>
+            <div class="skill-bar"><div class="skill-fill" style="width:88%"></div></div>
+          </div>
+          <div class="skill">
+            <h4>JavaScript</h4>
+            <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+          </div>
+          <div class="skill">
+            <h4>React</h4>
+            <div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div>
+          </div>
+          <div class="skill">
+            <h4>JAVA</h4>
+            <div class="skill-bar"><div class="skill-fill" style="width:78%"></div></div>
+          </div>
+          <div class="skill">
+            <h4>PYTHON</h4>
+            <div class="skill-bar"><div class="skill-fill" style="width:67%"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-grid">
+          <form id="contact-form" class="contact-form" onsubmit="event.preventDefault(); alert('This is demo only — wire up a backend or use Formspree!');">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required/>
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="6" required></textarea>
+            </label>
+            <button class="btn" type="submit">Send Message</button>
+          </form>
+
+          <div class="contact-info">
+            <h3>Get in touch</h3>
+            <p>Or email me at</p>
+            <div class="social">
+              <a href="mailto:manoharjorige@gmail.com">manoharjorige@gmail.com</a>
+             <!-- <a href="#" target="_blank">GitHub</a>
+              <a href="#" target="_blank">LinkedIn</a>
+              <a href="#" target="_blank">Twitter</a>-->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> JORIGE MANOHAR </p>
+    </div>
+  </footer>
+
+  <script>
+    // Basic interactions: mobile nav toggle, smooth scroll, project filter, set year
+document.addEventListener('DOMContentLoaded', function () {
+  // year
+  const yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  // mobile nav toggle
+  const navToggle = document.getElementById('nav-toggle');
+  const siteNav = document.getElementById('site-nav');
+  navToggle && navToggle.addEventListener('click', () => {
+    siteNav.classList.toggle('open');
+  });
+
+  // close nav when clicking link (mobile)
+  document.querySelectorAll('.nav-link').forEach(link => {
+    link.addEventListener('click', () => siteNav.classList.remove('open'));
+  });
+
+  // smooth scroll for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', function (e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({behavior:'smooth', block:'start'});
+      }
+    });
+  });
+
+  // project filter
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const projectCards = document.querySelectorAll('.project-card');
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelector('.filter-btn.active')?.classList.remove('active');
+      btn.classList.add('active');
+      const type = btn.dataset.filter;
+      projectCards.forEach(card => {
+        if (type === 'all' || card.dataset.type === type) {
+          card.style.display = '';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  });
+
+  // simple keyboard accessibility: Esc close nav
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') siteNav.classList.remove('open');
+  });
+});
+
+ 
+    document.getElementById("response").addEventListener("submit", function(e) {
+      e.preventDefault(); // prevent page reload
+
+      fetch("https://formsubmit.co/ajax/postboxinbox90@gmail.com", {
+        method: "POST",
+        body: new FormData(this)
+      })
+      .then(response => response.json())
+      .then(data => {
+        document.getElementById("status").innerText = "✅sent to manohar";
+        this.reset(); // clear form for new feedback
+      })
+      .catch(error => {
+        document.getElementById("status").innerText = "❌ Something went wrong";
+        console.error(error);
+      });
+    });
+  
+
+  </script>
+</body>
+</html>
